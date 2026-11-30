@@ -19,6 +19,8 @@ nav_order: 9
 | [Real-Time Flood Monitoring](#real-time-flood-monitoring)                                                 | Environment Agency                                  | Open      | [Data link 1](https://environment.data.gov.uk/flood-monitoring/doc/reference)                                                                                                   | [Data link 2](https://environment.data.gov.uk/flood-monitoring/archive)                                                 | [Docs link](https://environment.data.gov.uk/flood-monitoring/doc/reference#data)                                             |
 | [Food Hygiene Ratings](#food-hygiene-ratings)                                                             | Food Standards Agency                               | Open      | [Data link 1](https://api.ratings.food.gov.uk/Help/Index)                                                                                                                       | [Data link 2](https://ratings.food.gov.uk/open-data)                                                                    | [Docs link](https://ratings.food.gov.uk/open-data)                                                                           |
 | [Outdoor Fire Incidents](#outdoor-fire-incidents)                                                         | Ministry of Housing, Communities & Local Government | Open      | [Data link 1](https://www.gov.uk/government/statistics/fire-statistics-incident-level-datasets)                                                                                 |                                                                                                                         | [Docs link](https://www.gov.uk/government/statistics/fire-statistics-incident-level-datasets/outdoor-fires-dataset-guidance) |
+| [Greenhouse Gas Inventory](#greenhouse-gas-inventory)                                                     | National Atmospheric Emissions Inventory            | Open      | [Data link 1](https://naei.energysecurity.gov.uk/greenhouse-gases/greenhouse-gas-emissions-data)                                                                                | [Data link 2](https://naei.energysecurity.gov.uk/data/maps/download-gridded-emissions)                                  | [Docs link](https://naei.energysecurity.gov.uk/about-inventory/national-inventory-system)                                    |
+| [Air Quality Pollutant Inventory](#air-quality-pollutant-inventory)                                       | National Atmospheric Emissions Inventory            | Open      | [Data link 1](https://naei.energysecurity.gov.uk/air-pollutants/air-pollutant-emissions-data)                                                                                   | [Data link 2](https://naei.energysecurity.gov.uk/data/maps/download-gridded-emissions)                                  | [Docs link](https://naei.energysecurity.gov.uk/about-inventory/national-inventory-system)                                    |
 | [Summary Hospital-level Mortality Indicators - SHMI](#summary-hospital-level-mortality-indicators---shmi) | NHS Digital                                         | Open      | [Data link 1](https://digital.nhs.uk/data-and-information/publications/statistical/shmi#latest-statistics)                                                                      |                                                                                                                         | [Docs link](https://digital.nhs.uk/data-and-information/publications/ci-hub/summary-hospital-level-mortality-indicator-shmi) |
 | [2021 Census Statistics](#2021-census-statistics)                                                         | Office for National Statistics                      | Open      | [Data link 1](https://www.nomisweb.co.uk/census/2021/data_finder)                                                                                                               | [Data link 2](https://www.nomisweb.co.uk/api/v01/help)                                                                  | [Docs link](https://www.ons.gov.uk/census/census2021dictionary)                                                              |
 | [Police Indicents and Arrests](#police-indicents-and-arrests)                                             | Police UK                                           | Open      | [Data link 1](https://data.police.uk/data/)                                                                                                                                     | [Data link 2](https://data.police.uk/docs/)                                                                             | [Docs link](https://data.police.uk/about/)                                                                                   |
@@ -160,6 +162,34 @@ Detailed information on outdoor fire incidents attended by fire and rescue servi
 - **Data link 1:** [Data link 1](https://www.gov.uk/government/statistics/fire-statistics-incident-level-datasets)
 - **Data link 2:** 
 - **Docs link:** [Docs link](https://www.gov.uk/government/statistics/fire-statistics-incident-level-datasets/outdoor-fires-dataset-guidance)
+
+
+
+## Greenhouse Gas Inventory
+
+Gridded estimates for greenhouse gasses provided at a 1km grid. The gasses are Carbon Dioxide, Methane, Nitrous Oxide, Hydroflourocarbons, Perfluorocarbons, Sulphur Hexaflouride, and Nitrogen Trifluoride. The data is compiled and interpolated from many sources in accordance with international guidance from the Intergovernmental Panel on Climate Change and the European Environment Agency. Data is available from 1990 until two years before the present, but not all layers have consistent coverage for all years. Data recorded from point sources is also available in raw form.
+
+- **Category:** Health & Safety
+- **Secondary Category:** Climate & Weather
+- **Provider:** National Atmospheric Emissions Inventory
+- **Licensing:** Open
+- **Data link 1:** [Data link 1](https://naei.energysecurity.gov.uk/greenhouse-gases/greenhouse-gas-emissions-data)
+- **Data link 2:** [Data link 2](https://naei.energysecurity.gov.uk/data/maps/download-gridded-emissions)
+- **Docs link:** [Docs link](https://naei.energysecurity.gov.uk/about-inventory/national-inventory-system)
+
+
+
+## Air Quality Pollutant Inventory
+
+Gridded estimates for air pollutants provided at a 1km grid. These are gasses which are detrimental to human health, the environment, and biodiversity. The data is compiled and interpolated from many sources in accordance with international guidance from the Intergovernmental Panel on Climate Change and the European Environment Agency. Data is available from 1990 until two years before the present, but not all layers have consistent coverage for all years. Data recorded from point sources is also available in raw form.
+
+- **Category:** Health & Safety
+- **Secondary Category:** Climate & Weather
+- **Provider:** National Atmospheric Emissions Inventory
+- **Licensing:** Open
+- **Data link 1:** [Data link 1](https://naei.energysecurity.gov.uk/air-pollutants/air-pollutant-emissions-data)
+- **Data link 2:** [Data link 2](https://naei.energysecurity.gov.uk/data/maps/download-gridded-emissions)
+- **Docs link:** [Docs link](https://naei.energysecurity.gov.uk/about-inventory/national-inventory-system)
 
 
 

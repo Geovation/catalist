@@ -21,6 +21,8 @@ nav_order: 6
 | [HadUK-Grid](#haduk-grid)                                                         | Met Office                                          | Open      | [Data link 1](https://data.ceda.ac.uk/badc/ukmo-hadobs/data/insitu/MOHC/HadOBS/HadUK-Grid)                                             |                                                                                                                         | [Docs link](https://www.metoffice.gov.uk/research/climate/maps-and-data/data/haduk-grid/haduk-grid)                              |
 | [WRI and Meta Tree Canopy Height Map](#wri-and-meta-tree-canopy-height-map)       | META                                                | Open      | [Data link 1](https://registry.opendata.aws/dataforgood-fb-forests/)                                                                   |                                                                                                                         | [Docs link](https://github.com/facebookresearch/HighResCanopyHeight)                                                             |
 | [Outdoor Fire Incidents](#outdoor-fire-incidents)                                 | Ministry of Housing, Communities & Local Government | Open      | [Data link 1](https://www.gov.uk/government/statistics/fire-statistics-incident-level-datasets)                                        |                                                                                                                         | [Docs link](https://www.gov.uk/government/statistics/fire-statistics-incident-level-datasets/outdoor-fires-dataset-guidance)     |
+| [Greenhouse Gas Inventory](#greenhouse-gas-inventory)                             | National Atmospheric Emissions Inventory            | Open      | [Data link 1](https://naei.energysecurity.gov.uk/greenhouse-gases/greenhouse-gas-emissions-data)                                       | [Data link 2](https://naei.energysecurity.gov.uk/data/maps/download-gridded-emissions)                                  | [Docs link](https://naei.energysecurity.gov.uk/about-inventory/national-inventory-system)                                        |
+| [Air Quality Pollutant Inventory](#air-quality-pollutant-inventory)               | National Atmospheric Emissions Inventory            | Open      | [Data link 1](https://naei.energysecurity.gov.uk/air-pollutants/air-pollutant-emissions-data)                                          | [Data link 2](https://naei.energysecurity.gov.uk/data/maps/download-gridded-emissions)                                  | [Docs link](https://naei.energysecurity.gov.uk/about-inventory/national-inventory-system)                                        |
 | [Sites of Special Scientific Interest](#sites-of-special-scientific-interest)     | Natural England                                     | Open      | [Data link 1](https://naturalengland-defra.opendata.arcgis.com/datasets/Defra::sites-of-special-scientific-interest-england/explore)   | [Data link 2](https://environment.data.gov.uk/spatialdata/sites-of-special-scientific-interest-england/ogc/features/v1) | [Docs link](https://naturalengland-defra.opendata.arcgis.com/datasets/Defra::sites-of-special-scientific-interest-england/about) |
 | [SatVu Thermal Imagery](#satvu-thermal-imagery)                                   | SatVu                                               | Premium   | [Data link 1](https://docs.satellitevu.com/developers/api/overview/)                                                                   | [Data link 2](https://github.com/SatelliteVu/satvu-api-sdk)                                                             | [Docs link](https://www.satellitevu.com/products/thermal-imagery)                                                                |
 | [National River Flow Archive](#national-river-flow-archive)                       | UK Centre for Ecology & Hydrology                   | Open      | [Data link 1](https://nrfaapps.ceh.ac.uk/nrfa/nrfa-api.html)                                                                           |                                                                                                                         | [Docs link](https://nrfa.ceh.ac.uk/)                                                                                             |
@@ -190,6 +192,34 @@ Detailed information on outdoor fire incidents attended by fire and rescue servi
 - **Data link 1:** [Data link 1](https://www.gov.uk/government/statistics/fire-statistics-incident-level-datasets)
 - **Data link 2:** 
 - **Docs link:** [Docs link](https://www.gov.uk/government/statistics/fire-statistics-incident-level-datasets/outdoor-fires-dataset-guidance)
+
+
+
+## Greenhouse Gas Inventory
+
+Gridded estimates for greenhouse gasses provided at a 1km grid. The gasses are Carbon Dioxide, Methane, Nitrous Oxide, Hydroflourocarbons, Perfluorocarbons, Sulphur Hexaflouride, and Nitrogen Trifluoride. The data is compiled and interpolated from many sources in accordance with international guidance from the Intergovernmental Panel on Climate Change and the European Environment Agency. Data is available from 1990 until two years before the present, but not all layers have consistent coverage for all years. Data recorded from point sources is also available in raw form.
+
+- **Category:** Health & Safety
+- **Secondary Category:** Climate & Weather
+- **Provider:** National Atmospheric Emissions Inventory
+- **Licensing:** Open
+- **Data link 1:** [Data link 1](https://naei.energysecurity.gov.uk/greenhouse-gases/greenhouse-gas-emissions-data)
+- **Data link 2:** [Data link 2](https://naei.energysecurity.gov.uk/data/maps/download-gridded-emissions)
+- **Docs link:** [Docs link](https://naei.energysecurity.gov.uk/about-inventory/national-inventory-system)
+
+
+
+## Air Quality Pollutant Inventory
+
+Gridded estimates for air pollutants provided at a 1km grid. These are gasses which are detrimental to human health, the environment, and biodiversity. The data is compiled and interpolated from many sources in accordance with international guidance from the Intergovernmental Panel on Climate Change and the European Environment Agency. Data is available from 1990 until two years before the present, but not all layers have consistent coverage for all years. Data recorded from point sources is also available in raw form.
+
+- **Category:** Health & Safety
+- **Secondary Category:** Climate & Weather
+- **Provider:** National Atmospheric Emissions Inventory
+- **Licensing:** Open
+- **Data link 1:** [Data link 1](https://naei.energysecurity.gov.uk/air-pollutants/air-pollutant-emissions-data)
+- **Data link 2:** [Data link 2](https://naei.energysecurity.gov.uk/data/maps/download-gridded-emissions)
+- **Docs link:** [Docs link](https://naei.energysecurity.gov.uk/about-inventory/national-inventory-system)
 
 
 
