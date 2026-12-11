@@ -19,7 +19,7 @@ nav_order: 12
 | [OS NGD Geographical Names Theme](#os-ngd-geographical-names-theme)         | Ordnance Survey          | Premium   | [Data link 1](https://www.ordnancesurvey.co.uk/products/os-named-features)                     | [Data link 2](https://docs.os.uk/osngd/getting-started/access-the-os-ngd-api/os-ngd-api-features/technical-specification/features#get-collections-collectionid-items) | [Docs link](https://docs.os.uk/osngd/data-structure/geographical-names)                               |
 | [Overture Maps Places Layer](#overture-maps-places-layer)                   | Overture Maps Foundation | Open      | [Data link 1](https://docs.overturemaps.org/getting-data/)                                     | [Data link 2](https://github.com/OvertureMaps/overturemaps-py)                                                                                                        | [Docs link](https://docs.overturemaps.org/guides/places/)                                             |
 | [TomTom Places & POIs](#tomtom-places-&-pois)                               | TomTom                   | Premium   | [Data link 1](https://docs.tomtom.com/#:~:text=Documentation-,Places,-Batch%20Search%20API)    |                                                                                                                                                                       | [Docs link](https://www.tomtom.com/products/places-apis/)                                             |
-| [TripAdvisor Locations & Attractions](#tripadvisor-locations-&-attractions) | TripAdvisor              | Premium   | [Data link 1](https://www.tripadvisor.com/developers?screen=credentials)                       |                                                                                                                                                                       | [Docs link](https://tripadvisor-content-api.readme.io/reference/overview)                             |
+| [TripAdvisor Locations & Attractions](#tripadvisor-locations-&-attractions) | TripAdvisor              | Premium   | [Data link 1](https://docs.terra.tripadvisor.com/docs/overview)                                |                                                                                                                                                                       | [Docs link](https://www.tripadvisor.com/developers)                                                   |
 | [Wikidata](#wikidata)                                                       | Wikimedia Foundation     | Open      | [Data link 1](https://www.mediawiki.org/wiki/Wikidata_Query_Service/User_Manual)               | [Data link 2](https://enterprise.wikimedia.com/docs/api/#description/introduction)                                                                                    | [Docs link](https://www.wikidata.org/wiki/Wikidata:Main_Page)                                         |
 | [X API](#x-api)                                                             | X                        | Premium   | [Data link 1](https://developer.x.com/en/portal/dashboard)                                     |                                                                                                                                                                       | [Docs link](https://docs.x.com/x-api/introduction)                                                    |
 
@@ -171,9 +171,9 @@ Name, address, rating, URLs, reviews and photos of various attractions and locat
 - **Secondary Category:** Retail
 - **Provider:** TripAdvisor
 - **Licensing:** Premium
-- **Data link 1:** [Data link 1](https://www.tripadvisor.com/developers?screen=credentials)
+- **Data link 1:** [Data link 1](https://docs.terra.tripadvisor.com/docs/overview)
 - **Data link 2:** 
-- **Docs link:** [Docs link](https://tripadvisor-content-api.readme.io/reference/overview)
+- **Docs link:** [Docs link](https://www.tripadvisor.com/developers)
 
 
 

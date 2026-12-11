@@ -18,7 +18,8 @@ nav_order: 9
 | [Water Quality Data Archive](#water-quality-data-archive)                                                 | Environment Agency                                  | Open      | [Data link 1](https://environment.data.gov.uk/water-quality/api-docs)                                                                                                           | [Data link 2](https://environment.data.gov.uk/water-quality/downloads)                                                  | [Docs link](https://environment.data.gov.uk/dataset/8034d47a-ba8a-4978-aca0-bd5d6e870536)                                    |
 | [Real-Time Flood Monitoring](#real-time-flood-monitoring)                                                 | Environment Agency                                  | Open      | [Data link 1](https://environment.data.gov.uk/flood-monitoring/doc/reference)                                                                                                   | [Data link 2](https://environment.data.gov.uk/flood-monitoring/archive)                                                 | [Docs link](https://environment.data.gov.uk/flood-monitoring/doc/reference#data)                                             |
 | [Food Hygiene Ratings](#food-hygiene-ratings)                                                             | Food Standards Agency                               | Open      | [Data link 1](https://api.ratings.food.gov.uk/Help/Index)                                                                                                                       | [Data link 2](https://ratings.food.gov.uk/open-data)                                                                    | [Docs link](https://ratings.food.gov.uk/open-data)                                                                           |
-| [Outdoor Fire Incidents](#outdoor-fire-incidents)                                                         | Ministry of Housing, Communities & Local Government | Open      | [Data link 1](https://www.gov.uk/government/statistics/fire-statistics-incident-level-datasets)                                                                                 |                                                                                                                         | [Docs link](https://www.gov.uk/government/statistics/fire-statistics-incident-level-datasets/outdoor-fires-dataset-guidance) |
+| [The Library Directory](#the-library-directory)                                                           | LibraryCommons                                      | Open      | [Data link 1](https://www.librarycommons.org.uk/libraries/)                                                                                                                     |                                                                                                                         | [Docs link](https://schema.librarydata.uk/)                                                                                  |
+| [Outdoor Fire Incidents](#outdoor-fire-incidents)                                                         | Ministry of Housing, Communities & Local Government | Open      | [Data link 1](https://www.gov.uk/government/statistics/fire-statistics-incident-level-datasets#documents)                                                                       |                                                                                                                         | [Docs link](https://www.gov.uk/government/statistics/fire-statistics-incident-level-datasets/outdoor-fires-dataset-guidance) |
 | [Greenhouse Gas Inventory](#greenhouse-gas-inventory)                                                     | National Atmospheric Emissions Inventory            | Open      | [Data link 1](https://naei.energysecurity.gov.uk/greenhouse-gases/greenhouse-gas-emissions-data)                                                                                | [Data link 2](https://naei.energysecurity.gov.uk/data/maps/download-gridded-emissions)                                  | [Docs link](https://naei.energysecurity.gov.uk/about-inventory/national-inventory-system)                                    |
 | [Air Quality Pollutant Inventory](#air-quality-pollutant-inventory)                                       | National Atmospheric Emissions Inventory            | Open      | [Data link 1](https://naei.energysecurity.gov.uk/air-pollutants/air-pollutant-emissions-data)                                                                                   | [Data link 2](https://naei.energysecurity.gov.uk/data/maps/download-gridded-emissions)                                  | [Docs link](https://naei.energysecurity.gov.uk/about-inventory/national-inventory-system)                                    |
 | [Summary Hospital-level Mortality Indicators - SHMI](#summary-hospital-level-mortality-indicators---shmi) | NHS Digital                                         | Open      | [Data link 1](https://digital.nhs.uk/data-and-information/publications/statistical/shmi#latest-statistics)                                                                      |                                                                                                                         | [Docs link](https://digital.nhs.uk/data-and-information/publications/ci-hub/summary-hospital-level-mortality-indicator-shmi) |
@@ -151,6 +152,20 @@ Hygiene ratings for establishments where people eat: restaurants, pubs, cafés, 
 
 
 
+## The Library Directory
+
+Locations, addreses and details about public libraries, and mobile library stops. This is a compiled list from local authority library services. Where available, it includes staffing hours, contact details, and availability of various facilities. Also includes historic libraries and year of closure.
+
+- **Category:** Health & Safety
+- **Secondary Category:** Demographics
+- **Provider:** LibraryCommons
+- **Licensing:** Open
+- **Data link 1:** [Data link 1](https://www.librarycommons.org.uk/libraries/)
+- **Data link 2:** 
+- **Docs link:** [Docs link](https://schema.librarydata.uk/)
+
+
+
 ## Outdoor Fire Incidents
 
 Detailed information on outdoor fire incidents attended by fire and rescue services. Location is provide at the LSOA level. Includes damage area (up to 99 square meters), date, severity (primary or secondary), and the location cateogry (eg. grassland, woodland, crops, loose refuse, domestic garden etc.). Could be used to identify wildfires. Includes historic data back to 2010. Updated annually.
@@ -159,7 +174,7 @@ Detailed information on outdoor fire incidents attended by fire and rescue servi
 - **Secondary Category:** Climate & Weather
 - **Provider:** Ministry of Housing, Communities & Local Government
 - **Licensing:** Open
-- **Data link 1:** [Data link 1](https://www.gov.uk/government/statistics/fire-statistics-incident-level-datasets)
+- **Data link 1:** [Data link 1](https://www.gov.uk/government/statistics/fire-statistics-incident-level-datasets#documents)
 - **Data link 2:** 
 - **Docs link:** [Docs link](https://www.gov.uk/government/statistics/fire-statistics-incident-level-datasets/outdoor-fires-dataset-guidance)
 

@@ -18,6 +18,7 @@ nav_order: 7
 | [Places of Worship (non-CofE)](#places-of-worship-(non-cofe))                 | HM Passport Office                                  | Open      | [Data link 1](https://www.data.gov.uk/dataset/143fdbae-daae-45b1-b970-061dcaaf109f/places-of-worship)                                                                                 |                                                                                                                         | [Docs link](https://www.gov.uk/government/publications/places-of-worship-registered-for-marriage)                          |
 | [Historic Elections Results](#historic-elections-results)                     | House of Commons Library                            | Open      | [Data link 1](https://commonslibrary.parliament.uk/research-briefings/cbp-8647/)                                                                                                      |                                                                                                                         | [Docs link](https://commonslibrary.parliament.uk/research-briefings/cbp-8647/)                                             |
 | [Recent General Election Results](#recent-general-election-results)           | House of Commons Library                            | Open      | [Data link 1](https://commonslibrary.parliament.uk/research-briefings/cbp-10009/)                                                                                                     | [Data link 2](https://commonslibrary.parliament.uk/census-data-how-do-constituencies-with-different-demographics-vote/) | [Docs link](https://commonslibrary.parliament.uk/research-briefings/cbp-10009/)                                            |
+| [The Library Directory](#the-library-directory)                               | LibraryCommons                                      | Open      | [Data link 1](https://www.librarycommons.org.uk/libraries/)                                                                                                                           |                                                                                                                         | [Docs link](https://schema.librarydata.uk/)                                                                                |
 | [MHCLG Open Data](#mhclg-open-data)                                           | Ministry of Housing, Communities & Local Government | Open      | [Data link 1](https://opendatacommunities.org/resource?uri=http%3A%2F%2Fopendatacommunities.org%2Fdef%2Fconcept%2Ffolders%2Fthemes)                                                   | [Data link 2](https://opendatacommunities.org/help?tab=api)                                                             | [Docs link](https://www.gov.uk/government/organisations/ministry-of-housing-communities-local-government/about/statistics) |
 | [Indices of Multiple Deprivation 2025](#indices-of-multiple-deprivation-2025) | Ministry of Housing, Communities & Local Government | Open      | [Data link 1](https://www.gov.uk/government/statistics/english-indices-of-deprivation-2025#documents)                                                                                 |                                                                                                                         | [Docs link](https://assets.publishing.service.gov.uk/media/68ff59c80f801e57b5bef907/ID_2025_Technical_Report.pdf)          |
 | [2021 Census Statistics](#2021-census-statistics)                             | Office for National Statistics                      | Open      | [Data link 1](https://www.nomisweb.co.uk/census/2021/data_finder)                                                                                                                     | [Data link 2](https://www.nomisweb.co.uk/api/v01/help)                                                                  | [Docs link](https://www.ons.gov.uk/census/census2021dictionary)                                                            |
@@ -150,6 +151,20 @@ Historic elections results by constituency since 1918.
 - **Data link 1:** [Data link 1](https://commonslibrary.parliament.uk/research-briefings/cbp-10009/)
 - **Data link 2:** [Data link 2](https://commonslibrary.parliament.uk/census-data-how-do-constituencies-with-different-demographics-vote/)
 - **Docs link:** [Docs link](https://commonslibrary.parliament.uk/research-briefings/cbp-10009/)
+
+
+
+## The Library Directory
+
+Locations, addreses and details about public libraries, and mobile library stops. This is a compiled list from local authority library services. Where available, it includes staffing hours, contact details, and availability of various facilities. Also includes historic libraries and year of closure.
+
+- **Category:** Health & Safety
+- **Secondary Category:** Demographics
+- **Provider:** LibraryCommons
+- **Licensing:** Open
+- **Data link 1:** [Data link 1](https://www.librarycommons.org.uk/libraries/)
+- **Data link 2:** 
+- **Docs link:** [Docs link](https://schema.librarydata.uk/)
 
 
 

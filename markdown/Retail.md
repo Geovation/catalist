@@ -18,7 +18,7 @@ nav_order: 13
 | [HMLR UK Companies Data](#hmlr-uk-companies-data)                                                           | HM Land Registry        | Open      | [Data link 1](https://use-land-property-data.service.gov.uk/datasets/ccod)                                                                 | [Data link 2](https://use-land-property-data.service.gov.uk/datasets/ocod) | [Docs link](https://use-land-property-data.service.gov.uk/datasets/ccod/tech-spec)                         |
 | [Airbnb Listings](#airbnb-listings)                                                                         | InsideAirbnb            | Open      | [Data link 1](https://insideairbnb.com/get-the-data)                                                                                       |                                                                            | [Docs link](https://docs.google.com/spreadsheets/d/1iWCNJcSutYqpULSQHlNyGInUvHg2BoUGoNRIGa6Szc4/edit)      |
 | [OS NGD Admin & Statistical Units - Functional Areas](#os-ngd-admin-&-statistical-units---functional-areas) | Ordnance Survey         | Premium   | [Data link 1](https://osdatahub.os.uk/data/downloads/recipe-library)                                                                       |                                                                            | [Docs link](https://docs.os.uk/osngd/data-structure/administrative-and-statistical-units/functional-areas) |
-| [TripAdvisor Locations & Attractions](#tripadvisor-locations-&-attractions)                                 | TripAdvisor             | Premium   | [Data link 1](https://www.tripadvisor.com/developers?screen=credentials)                                                                   |                                                                            | [Docs link](https://tripadvisor-content-api.readme.io/reference/overview)                                  |
+| [TripAdvisor Locations & Attractions](#tripadvisor-locations-&-attractions)                                 | TripAdvisor             | Premium   | [Data link 1](https://docs.terra.tripadvisor.com/docs/overview)                                                                            |                                                                            | [Docs link](https://www.tripadvisor.com/developers)                                                        |
 | [VO Rating List](#vo-rating-list)                                                                           | Valuation Office        | Open      | [Data link 1](https://voaratinglists.blob.core.windows.net/html/rlidata.htm#availabledownloads)                                            |                                                                            | [Docs link](https://voaratinglists.blob.core.windows.net/html/rlidata.htm#technicalguidance)               |
 
 ## Expedia & Vrbo Property Content
@@ -155,9 +155,9 @@ Name, address, rating, URLs, reviews and photos of various attractions and locat
 - **Secondary Category:** Retail
 - **Provider:** TripAdvisor
 - **Licensing:** Premium
-- **Data link 1:** [Data link 1](https://www.tripadvisor.com/developers?screen=credentials)
+- **Data link 1:** [Data link 1](https://docs.terra.tripadvisor.com/docs/overview)
 - **Data link 2:** 
-- **Docs link:** [Docs link](https://tripadvisor-content-api.readme.io/reference/overview)
+- **Docs link:** [Docs link](https://www.tripadvisor.com/developers)
 
 
 
